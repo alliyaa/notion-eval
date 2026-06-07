@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+.env.local
+eval_log.json
+*.egg-info/
+.venv/
+venv/
